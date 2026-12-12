@@ -14,8 +14,8 @@
 1. 将项目推送到 GitHub 仓库的 `main` 分支。
 2. 打开仓库的 **Actions → Build Android APK**。
 3. 点击 **Run workflow**，或直接推送网页修改触发构建。
-4. 构建完成后下载 `work-clock-debug-apk`。
-5. 解压下载的 Artifact，得到 `app-debug.apk`，传到安卓手机安装。
+4. 构建完成后下载 `work-clock-apk`。
+5. 解压下载的 Artifact，得到 `app-release.apk`，传到安卓手机安装。
 
 ## 数据迁移
 
@@ -34,4 +34,4 @@ pnpm run cap:sync
 
 ## 签名说明
 
-当前 Actions 默认生成 Debug APK，适合首次安装测试。长期使用前应改为固定签名的 Release APK，否则不同构建的 APK 可能无法直接覆盖升级。固定签名文件和密码不能丢失。
+Actions 使用仓库 Secrets 中保存的固定签名证书生成 Release APK。以后更新 App 时必须继续使用同一签名文件和密码，请将签名文件离线备份。
