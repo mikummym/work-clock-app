@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.netlify.adorable_hotteok_686687.twa",
+    "sha256_cert_fingerprints": ["5E:1D:97:2A:10:B0:E0:C0:C4:42:FE:96:95:F9:35:99:ED:3F:24:68:ED:7D:A0:4A:74:46:FA:E0:4B:ED:57:2C"]
+  }
+}]

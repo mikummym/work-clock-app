@@ -1,0 +1,20 @@
+{
+  "name": "work-clock-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "今天你加班了吗 - 本地工时打卡应用",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "prepare:web": "node scripts/prepare-web.mjs",
+    "cap:sync": "pnpm run prepare:web && cap sync android",
+    "assets:generate": "capacitor-assets generate --android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.1"
+  }
+}

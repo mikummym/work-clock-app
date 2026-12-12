@@ -1,0 +1,8 @@
+{
+  "appId": "com.mikummym.workclock",
+  "appName": "今天你加班了吗",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

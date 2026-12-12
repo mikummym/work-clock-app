@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - '@capacitor/android@8.7.1 || 9.2.0'
+  - '@capacitor/cli@8.7.1 || 9.2.0'
+  - '@capacitor/core@8.7.1 || 9.2.0'
